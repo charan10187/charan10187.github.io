@@ -16,7 +16,7 @@ window.PORTFOLIO_CONFIG = {
     firstName: "Sri Charan",                  // Shown in the top-left navbar
     fullName: "Sri Charan Surepalli",         // Shown in the Hero headline & footer
     initials: "SC",                           // Fallback avatar if photo.jpg is missing
-    photoFile: "photo1.jpeg",                   // Keep photo.jpg in the same folder
+    photoFile: "photo.jpg",                   // Keep photo.jpg in the same folder
     resumeFile: "Charan.SDE.pdf",                 // Keep resume.pdf in the same folder
     resumeDownloadName: "Sri_Charan_Surepalli_Resume.pdf",
     roleLine: "Full-Stack Developer",
